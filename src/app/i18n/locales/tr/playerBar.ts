@@ -1,0 +1,25 @@
+import type { Message } from '../../types';
+
+export const playerBar = {
+  "playerBar.bar": "Oyuncu penceresi",
+  "playerBar.fullScreen": "Oyun masası ekranında tam ekran",
+  "playerBar.fullScreenHint": "İkinci ekranı oyuncu penceresiyle doldurur",
+  "playerBar.leaveFullScreen": "Tam ekrandan çık",
+  "playerBar.connectScreen": "İkinci ekran bağla",
+  "playerBar.curtainDown": "Haritayı gizle",
+  "playerBar.curtainUp": "Haritayı açığa çıkar",
+  "playerBar.toggleCurtain": "Oyuncu penceresinde haritayı gizle veya göster",
+  "playerBar.playersSee": "Oyun masası ayarları",
+  "playerBar.close": "Oyuncu penceresini kapat",
+  "playerBar.freeze": "Oyuncu görünümünü duraklat",
+  "playerBar.unfreeze": "Devam et: oyuncu görünümü seni yeniden takip eder",
+  "playerBar.freezeTrueScale": "Gerçek ölçek açıkken oyuncu görünümünü haritandaki çerçeveye sabitle",
+  "playerBar.takeBack": "Oyunculara gösterilen materyali geri çek",
+  "playerBar.openHint": "Sunulan sahneyi oyun masasındaki ekranda da göster",
+  "playerBar.freezeOnline": "Duraklatıldığında çevrim içi oyuncular karakter simgelerini hareket ettiremez",
+  "playerBar.playMode": "Oyun modu",
+  "playerBar.modeTable": "Karakter simgesi kontrolü",
+  "playerBar.modeRemote": "Uzaktan kontrol",
+  "playerBar.modeTableHint": "Her oyuncu kendi haritasında kendi karakter simgelerini hareket ettirir",
+  "playerBar.modeRemoteHint": "Telefonlar ortak ekran için kumanda görevi görür",
+} satisfies Record<string, Message>;

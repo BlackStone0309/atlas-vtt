@@ -1,0 +1,25 @@
+import type { Message } from '../../types';
+
+export const quest = {
+  "quest.quests": "Görevler",
+  "quest.new": "Yeni görev",
+  "quest.titleLabel": "Görev başlığı",
+  "quest.kindLabel": "Görev türü",
+  "quest.kind.main": "Ana görev",
+  "quest.kind.side": "Yan görev",
+  "quest.mainQuests": "Ana görevler",
+  "quest.sideQuests": "Yan görevler",
+  "quest.over": "Tamamlanan ve başarısız görevler",
+  "quest.none": "Henüz görev yok.",
+  "quest.placeHint": "Dünya haritasındaki bir işareti görevin notuna bağla. Görev etkin olduğu sürece oyuncular bu işareti görebilir.",
+  "quest.status.open": "Açık",
+  "quest.status.active": "Etkin",
+  "quest.status.done": "Tamamlandı",
+  "quest.status.failed": "Başarısız",
+  "quest.status.hidden": "Gizli",
+  "quest.statusOf": "{title} — görev durumu",
+  "quest.experience": "{count} XP",
+  "quest.createFailed": "Görev notu oluşturulamadı.",
+  "quest.openFailed": "Görev notu açılamadı.",
+  "quest.writeFailed": "Görev notu değiştirilemedi.",
+} satisfies Record<string, Message>;

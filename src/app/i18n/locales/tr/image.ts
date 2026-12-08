@@ -1,0 +1,25 @@
+import type { Message } from '../../types';
+
+export const image = {
+  "image.copy": "Görseli kopyala",
+  "image.openDefault": "Varsayılan uygulamada aç",
+  "image.openDefaultMenu": "Varsayılan uygulamada aç",
+  "image.display": "Oyuncu görünümünde göster",
+  "image.copied": "Görsel panoya kopyalandı",
+  "image.copyFailed": "Görsel kopyalanamadı",
+  "image.windowClosed": "Oyuncu penceresi açık değil. Önce aç.",
+  "image.windowUnavailable": "Oyuncu penceresine erişilemiyor",
+  "image.displayFailed": "Görsel oyuncu görünümünde gösterilemedi",
+  "image.closed": "Görsel gösterimi kapatıldı",
+  "image.tooLarge": "Bu görsel {width} × {height} piksel; Obsidian'ın açabileceği boyutu aşıyor. Sınır {megapixels} megapiksel ve kenar başına {side} piksel. Daha küçük boyutta dışa aktarıp yeniden içe aktar.",
+  "image.tooLargeForDevice": "Bu görsel {width} × {height} piksel; cihazın açabileceği {megapixels} megapiksel sınırını aşıyor. Daha küçük boyutta dışa aktarıp yeniden içe aktar.",
+  "image.unsupported": "Bu görsel {width} × {height} piksel; Obsidian'ın tek seferde açabileceğinden büyük. Atlas bu boyuttaki görselleri yalnızca standart JPEG veya geçmeli olmayan PNG olarak okuyabilir. {advice}",
+  "image.unsupported.progressive": "Aşamalı olmayan standart JPEG olarak kaydedip yeniden içe aktar.",
+  "image.unsupported.interlaced": "PNG'yi geçmesiz olarak kaydedip yeniden içe aktar.",
+  "image.unsupported.orientation": "Kamera verilerindeki döndürme bilgisi olmadan, doğru yönde dışa aktar ve yeniden içe aktar.",
+  "image.unsupported.scans": "Standart JPEG olarak kaydedip yeniden içe aktar.",
+  "image.unsupported.coding": "Standart 8 bit JPEG olarak kaydedip yeniden içe aktar.",
+  "image.unsupported.components": "RGB JPEG olarak kaydedip yeniden içe aktar.",
+  "image.unsupported.corrupt": "Dosya okunamadı; yeniden dışa aktar.",
+  "image.unreadable": "Bu görsel {width} × {height} piksel; Obsidian'ın tek seferde açabileceğinden büyük ve dosyası okunamadı. Yeniden dışa aktar ve içe aktar.",
+} satisfies Record<string, Message>;

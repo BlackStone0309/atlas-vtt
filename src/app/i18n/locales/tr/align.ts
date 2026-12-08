@@ -1,0 +1,27 @@
+import type { Message } from '../../types';
+
+export const align = {
+  "align.analysing": "Harita inceleniyor…",
+  "align.checking": "{type} bulundu. Hücre boyutu kontrol ediliyor…",
+  "align.waitingForTiles": "Harita parçaları bekleniyor · %{percent}",
+  "align.cornerFirst": "Bir hücrenin köşesine tıkla.",
+  "align.cornerNext": "Şimdi sağındaki köşeye tıkla.",
+  "align.find": "Otomatik algıla",
+  "align.flat": "Düz kenarlı",
+  "align.flatHexes": "üst kenarı düz altıgenler",
+  "align.freehandHint": "Önizleme hücresi haritadaki bir hücreyi tam kaplayana kadar yakınlaştır, ardından tıkla.",
+  "align.gridType": "Izgara türü",
+  "align.hexCornerFirst": "Bir altıgenin köşesine tıkla.",
+  "align.hexCornerNext": "Şimdi aynı altıgenin bitişik köşesine tıkla.",
+  "align.measureCount": "Ölçüm: {done} / {total}",
+  "align.measureMore": "Haritadaki çizgiler kesin bir sonuç vermedi. Bir hücre daha ölç.",
+  "align.noGrid": "Harita görselinde ızgara bulunamadı. Elle hizala.",
+  "align.orByHand": "Veya kendin hizala",
+  "align.pointy": "Sivri uçlu",
+  "align.pointyHexes": "üst ucu sivri altıgenler",
+  "align.square": "Kare",
+  "align.squares": "kareler",
+  "align.tab.freehand": "Serbest",
+  "align.tab.intersections": "Ölçerek hizala",
+  "align.title": "Izgara hizalama",
+} satisfies Record<string, Message>;

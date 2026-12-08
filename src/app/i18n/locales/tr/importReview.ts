@@ -1,0 +1,43 @@
+import type { Message } from '../../types';
+
+export const importReview = {
+  "importReview.addHint": "Bu koleksiyonu kasana ekle",
+  "importReview.applyHint": "Burada listelenen değişiklikleri uygula",
+  "importReview.backup": "İçe aktarmanın değiştirdiği veya kaldırdığı her dosya önce yedeklenir.",
+  "importReview.closeHint": "Hiçbir şey içe aktarmadan kapat",
+  "importReview.confirm.new": "İçe aktar",
+  "importReview.confirm.newer": "Güncelle",
+  "importReview.confirm.older": "Eski sürümü yükle",
+  "importReview.confirm.restore": "Orijinali geri yükle",
+  "importReview.confirm.same": "Değişiklikleri uygula",
+  "importReview.count.added": "{count} yeni",
+  "importReview.count.kept": "Değişikliklerinin {count} tanesi korundu",
+  "importReview.count.removed": "{count} kaldırıldı",
+  "importReview.count.updated": "{count} güncellendi",
+  "importReview.exported": "Dışa aktarılma zamanı: {time}",
+  "importReview.eyebrow.changed": "Değiştirilmiş kopya",
+  "importReview.eyebrow.new": "Koleksiyonu içe aktar",
+  "importReview.eyebrow.newer": "Güncelleme",
+  "importReview.eyebrow.older": "Eski sürüm",
+  "importReview.eyebrow.upToDate": "Güncel",
+  "importReview.nameTaken": "Zaten “{name}” adlı başka bir koleksiyonun var. Bunu şu adla içe aktar:",
+  "importReview.noRecord": "Bu kopya Atlas'ın önceki bir sürümüyle içe aktarıldığından Atlas senin değişikliklerini yazarın değişikliklerinden ayırt edemiyor. Farklar aşağıda listelenir; aksini seçmedikçe senin sürümün korunur.",
+  "importReview.notes": "Sürüm notları",
+  "importReview.older": "Sende v{installed} var. Bu dosya daha eski v{version} sürümünü içeriyor; yüklersen senin değiştirmediğin içerikler o sürümdeki haline döner.",
+  "importReview.otherPublisher": "Bu dosya, sendeki sürümden farklı bir yayıncı tarafından yayımlanmış. Yalnızca kaynağına güveniyorsan devam et.",
+  "importReview.ownCollection": "Bu koleksiyonu sen yayımladın, ancak dosya başka birinin yayımladığı bir sürüm olduğunu iddia ediyor. Yalnızca kaynağına güveniyorsan devam et.",
+  "importReview.restore": "Orijinali geri yükle: bu koleksiyonda değiştirdiğin veya sildiğin her şeyi de eski haline getir",
+  "importReview.restoreHint": "Değiştirdiğin her şeyi orijinaliyle değiştir",
+  "importReview.shared": "Bu, yazarın yayımladığı bir sürüm değil, başka birinin paylaştığı bir kopya. Kendi değişikliklerini içerebilir.",
+  "importReview.skipped": {
+    "one": "Atlas klasörünün dışındaki dosyalara başvuran {count} varlık dahil edilmeyecek:",
+    "other": "Atlas klasörünün dışındaki dosyalara başvuran {count} varlık dahil edilmeyecek:"
+  },
+  "importReview.title.changed": "“{name}” koleksiyonunun değiştirilmiş kopyası",
+  "importReview.title.new": "“{name}” koleksiyonunu içe aktar",
+  "importReview.title.newer": "“{name}” koleksiyonunu güncelle",
+  "importReview.title.older": "“{name}” koleksiyonunun eski sürümü",
+  "importReview.title.upToDate": "“{name}” güncel",
+  "importReview.upToDate": "Bu sürümdeki her şey zaten kasanda bulunuyor.",
+  "importReview.whatsNew": "Yenilikler"
+} satisfies Record<string, Message>;

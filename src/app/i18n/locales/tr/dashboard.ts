@@ -1,0 +1,31 @@
+import type { Message } from '../../types';
+
+export const dashboard = {
+  "dashboard.allCreatures": "Tümü ({count})",
+  "dashboard.thisFight": "Bu çatışma ({count})",
+  "dashboard.playerCharacters": "Oyuncu karakterleri ({count})",
+  "dashboard.statblockScope": "Gösterilecek istatistik blokları",
+  "dashboard.linkNote": "Bu haritaya bir not bağla",
+  "dashboard.closeScreen": "Oyun yöneticisi ekranını kapat",
+  "dashboard.linkOther": "Başka bir not bağla",
+  "dashboard.loading": "İstatistik blokları yükleniyor…",
+  "dashboard.openNote": "Notu yeni sekmede aç",
+  "dashboard.pickNote": "Haritanın yanında açık tutacağın notu seç",
+  "dashboard.justNow": "Az önce",
+  "dashboard.minutesAgo": "{count} dk. önce",
+  "dashboard.hoursAgo": "{count} sa. önce",
+  "dashboard.daysAgo": "{count} gün önce",
+  "dashboard.createScene": "Yeni sahne",
+  "dashboard.assets": "İçerik yöneticisi",
+  "dashboard.begin": "Başla",
+  "dashboard.continue": "Macerana devam et",
+  "dashboard.resume": "Devam et",
+  "dashboard.firstScene": "İlk sahneni oluştur",
+  "dashboard.firstSceneMeta": "Bir harita seç ve macera serine başla",
+  "dashboard.recent": "Son sahneler",
+  "dashboard.loadingScenes": "Sahneler yükleniyor…",
+  "dashboard.title": "Atlas kontrol paneli",
+  "dashboard.failed": "Kontrol paneli yüklenemedi. Hata ayrıntıları için geliştirici konsoluna bak.",
+  "dashboard.openFailed": "Sahne açılırken hata oluştu",
+  "dashboard.addMapFirst": "Önce bir harita görseli ekle, ardından bu görselden bir sahne oluştur."
+} satisfies Record<string, Message>;

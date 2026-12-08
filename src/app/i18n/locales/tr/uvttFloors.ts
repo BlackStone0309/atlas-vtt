@@ -1,0 +1,27 @@
+import type { Message } from '../../types';
+
+export const uvttFloors = {
+  "uvttFloors.fileProblem": "{file}: {problem}",
+  "uvttFloors.failed": "Dosyalar içe aktarılamadı.",
+  "uvttFloors.tooMany": "Bir sahne en fazla {count} kat içerebilir.",
+  "uvttFloors.tooLarge": "Dosyaların toplam boyutu {size} MB sınırını aşıyor.",
+  "uvttFloors.tooManyWalls": "Dosyalarda toplam {count} sınırından fazla duvar parçası var.",
+  "uvttFloors.tooManyLights": "Dosyalarda toplam {count} sınırından fazla ışık var.",
+  "uvttFloors.otherGrid": "{file} hücreleri {size} piksel, {other} hücreleri {otherSize} piksel genişliğinde; bu nedenle ortak bir ızgara kullanamıyorlar.",
+  "uvttFloors.mapName": "{scene}, {level}",
+  "uvttFloors.reading": "{files} okunuyor…",
+  "uvttFloors.importing": "“{name}” {count} katla içe aktarılıyor…",
+  "uvttFloors.couldNot": "“{name}” içe aktarılamadı. {problem}",
+  "uvttFloors.imported": {"other": "“{name}” {count} katla içe aktarıldı: {contents}."},
+  "uvttFloors.walls": {"other": "{count} duvar"},
+  "uvttFloors.doors": {"other": "{count} kapı"},
+  "uvttFloors.lights": {"other": "{count} ışık"},
+  "uvttFloors.lightsOff": "Parıltısı görsele zaten işlenmiş ışıklar kapatıldı.",
+  "uvttFloors.scaledDown": "{files} görselleri, haritanın desteklediği en büyük boyuta küçültüldü.",
+  "uvttFloors.title": "{count} haritayı içe aktar",
+  "uvttFloors.sceneName": "Sahne adı",
+  "uvttFloors.levels": "Katlar (en üst kat önce)",
+  "uvttFloors.asScenes": "{count} ayrı sahne olarak içe aktar",
+  "uvttFloors.asLevels": "Tek sahne olarak içe aktar",
+  "uvttFloors.separately": "Her dosya ayrı bir sahneye dönüştürüldü. {reason}",
+} satisfies Record<string, Message>;
